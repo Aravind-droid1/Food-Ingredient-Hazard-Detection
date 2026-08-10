@@ -170,27 +170,4 @@ Gemini returns a response like:
 
 ---
 
-## 🙋‍♂️ About Me
-Hi, I'm **Vipin Chandra Sao**, an aspiring full-stack software engineer passionate about solving real-world problems with modern web technologies. I created this project as part of my personal learning and to help others make better food choices using AI.
-
-If you'd like to connect or collaborate:
-- GitHub: [@vipinsao](https://github.com/vipinsao)
-- Twitter: [@vipinSao1](https://twitter.com/vipinSao1)
-
----
-
-## 🤝 Contributing
-Contributions, ideas, and feedback are always welcome!
-```bash
-# 1. Fork the repo
-# 2. Create your branch (git checkout -b feature/feature-name)
-# 3. Commit your changes (git commit -m 'Added something useful')
-# 4. Push to the branch (git push origin feature/feature-name)
-# 5. Open a Pull Request
-```
-
----
-
-> If you found this project helpful or inspiring, please ⭐ it and share it with your network. Thank you!
-
 _Last updated: 2025-10-30_
